@@ -34,8 +34,8 @@ import urllib.request
 
 REPO = os.path.dirname(os.path.abspath(__file__))
 SEASON = os.path.join(REPO, 'season')
-BASE = 'https://gooddayserviceshq-debug.github.io/balocka-catalog'
-OWNER_REPO = 'gooddayserviceshq-debug/balocka-catalog'
+BASE = 'https://balocka-creative.github.io/balocka-catalog'
+OWNER_REPO = 'BalockA-Creative/balocka-catalog'
 
 fails = []
 

@@ -27,7 +27,7 @@ import urllib.error
 import urllib.request
 
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-LIVE_BASE = "https://gooddayserviceshq-debug.github.io/balocka-catalog"
+LIVE_BASE = "https://balocka-creative.github.io/balocka-catalog"
 
 # Narrow exemptions. Each entry is (pattern, rule_ids) where rule_ids is the
 # set of rules that line is exempt from — or None meaning "exempt from all".

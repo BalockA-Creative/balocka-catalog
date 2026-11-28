@@ -244,7 +244,7 @@ def main():
 
     if "--live" in sys.argv:
         base = open("CNAME").read().strip() if os.path.exists("CNAME") else None
-        base = f"https://{base}" if base else "https://gooddayserviceshq-debug.github.io/balocka-catalog"
+        base = f"https://{base}" if base else "https://balocka-creative.github.io/balocka-catalog"
         print(f"\n=== live: {base} ===")
         for rel in ["season/data.js"]:
             url = f"{base}/{rel}?cachebust={os.getpid()}"

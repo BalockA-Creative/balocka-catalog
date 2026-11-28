@@ -33,10 +33,10 @@ import urllib.error
 import urllib.request
 
 REPO = os.path.dirname(os.path.abspath(__file__))
-OWNER_REPO = 'gooddayserviceshq-debug/balocka-catalog'
+OWNER_REPO = 'BalockA-Creative/balocka-catalog'
 # The SERVED origin. Not balocka.com -- that host does not resolve; the live
 # site is the Pages origin, which is what verify_tn_live.py gates too.
-BASE = 'https://gooddayserviceshq-debug.github.io/balocka-catalog/season/'
+BASE = 'https://balocka-creative.github.io/balocka-catalog/season/'
 UA = {'User-Agent': 'balocka-verify/1.0'}
 RESULTS = []
 
