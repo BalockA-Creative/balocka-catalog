@@ -140,7 +140,7 @@ def card(out, headline, sub, kicker, tex_src=None, accent=GOLD, mark="season/mar
     # footer: thin rule + the canonical host, so a forwarded card still says where it goes
     d.line([(PAD, H - 78), (W - PAD, H - 78)], fill=(255, 255, 255, 40), width=1)
     ff = font(F_BOLD, 21)
-    d.text((PAD, H - 58), "gooddayserviceshq-debug.github.io/balocka-catalog",
+    d.text((PAD, H - 58), "balocka-creative.github.io/balocka-catalog",
            font=ff, fill=MUTED)
 
     # bottom bar

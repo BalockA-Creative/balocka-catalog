@@ -13,7 +13,7 @@ import re
 import sys
 import urllib.request
 
-BASE = "https://gooddayserviceshq-debug.github.io/balocka-catalog"
+BASE = "https://balocka-creative.github.io/balocka-catalog"
 PAGES = {
     "/": dict(minors=True),
     "/season/": dict(minors=True),

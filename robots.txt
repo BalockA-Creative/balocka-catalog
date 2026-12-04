@@ -1,9 +1,9 @@
 # ⚠️ THIS FILE IS NOT IN EFFECT AND CANNOT BE. DO NOT RELY ON IT. ⚠️
 #
 # Crawlers read robots.txt ONLY from the origin root:
-#     https://gooddayserviceshq-debug.github.io/robots.txt
+#     https://balocka-creative.github.io/robots.txt
 # This site is a GitHub Pages *project* site, so its files are served under
-#     https://gooddayserviceshq-debug.github.io/balocka-catalog/...
+#     https://balocka-creative.github.io/balocka-catalog/...
 # and this file lands at /balocka-catalog/robots.txt, which no crawler fetches.
 # The origin root currently returns 404, so NO robots.txt governs this site at all.
 #

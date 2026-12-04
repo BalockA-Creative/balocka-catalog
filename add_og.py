@@ -12,7 +12,7 @@ to search. Those are different mechanisms and the child-safety rule is unaffecte
 import re
 import sys
 
-BASE = "https://gooddayserviceshq-debug.github.io/balocka-catalog"
+BASE = "https://balocka-creative.github.io/balocka-catalog"
 
 PAGES = {
     "index.html": dict(

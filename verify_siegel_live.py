@@ -21,8 +21,8 @@ import subprocess
 import sys
 import urllib.request
 
-BASE = 'https://gooddayserviceshq-debug.github.io/balocka-catalog'
-REPO = 'gooddayserviceshq-debug/balocka-catalog'
+BASE = 'https://balocka-creative.github.io/balocka-catalog'
+REPO = 'BalockA-Creative/balocka-catalog'
 GAME = 'siegel-0911'
 LOCAL = '/Users/blake/Desktop/_balocka/balocka-catalog-repo'
 

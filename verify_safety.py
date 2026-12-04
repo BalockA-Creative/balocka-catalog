@@ -2,7 +2,7 @@
 """Verify the child-safety protections on the catalog.
 
 robots.txt at /balocka-catalog/robots.txt is NOT honored by crawlers -- robots.txt
-is only read from the ORIGIN ROOT (https://gooddayserviceshq-debug.github.io/robots.txt),
+is only read from the ORIGIN ROOT (https://balocka-creative.github.io/robots.txt),
 which 404s. So the per-page `<meta name="robots" content="noindex">` tag is the
 only real protection. This checks every page has it.
 """
@@ -24,7 +24,7 @@ for f in pages:
         bad.append(f)
 
 print("\n=== live: what the sensitive pages actually serve ===")
-BASE = "https://gooddayserviceshq-debug.github.io/balocka-catalog"
+BASE = "https://balocka-creative.github.io/balocka-catalog"
 for p in ["season/", "photos/", "memorial/", "topgun/", ""]:
     try:
         with urllib.request.urlopen(f"{BASE}/{p}", timeout=20) as r:
@@ -37,7 +37,7 @@ for p in ["season/", "photos/", "memorial/", "topgun/", ""]:
 
 print("\n=== origin-root robots.txt (the only one crawlers read) ===")
 try:
-    urllib.request.urlopen("https://gooddayserviceshq-debug.github.io/robots.txt", timeout=20)
+    urllib.request.urlopen("https://balocka-creative.github.io/robots.txt", timeout=20)
     print("  200 - exists")
 except Exception as e:
     print(f"  {e} -> absent, so NO robots.txt governs this site")
